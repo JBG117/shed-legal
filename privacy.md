@@ -3,7 +3,7 @@ permalink: /privacy/
 ---
 # Shed Privacy Policy
 
-_Effective December 16, 2026_
+_Effective December 20, 2026_
 
 Shed is a calorie, weight and meal tracker for iPhone. This policy explains what data Shed uses, where it is kept and when any of it leaves your phone.
 
@@ -35,7 +35,7 @@ Data from Apple Health is used only to provide these features on your iPhone. It
   These requests go straight from your iPhone to Anthropic under your own Anthropic account and are handled under Anthropic's policies at anthropic.com/legal. Without a key, meal estimates use Apple Intelligence on your iPhone (the default), fridge life uses the standard 3–4 day guideline, and none of this is sent anywhere.
 - **Your Nightscout site**, only if you set one up: Shed reads glucose readings from the address you enter, using the token you provide. Shed never writes to Nightscout.
 
-Shed does not send your name, contact details, location, health data or food log anywhere.
+Shed never sends these services your name, contact details, location, data from Apple Health or your saved food log.
 
 ## TestFlight
 
